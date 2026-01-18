@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notes — Workbench</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">Workbench</a></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Notes</h1>
+        <p>A dated log of things learned, misconceptions corrected, and quiet observations. Newest first.</p>
+
+        <article>
+            <time datetime="2026-01-18">18 January 2026</time>
+            <h2>TCP congestion control revisited</h2>
+            <p>I went back to the original papers on TCP Reno and Cubic today. I had always thought of congestion control as mostly “slow down when packets are lost,” but the nuances of additive increase and multiplicative decrease are more elegant than I remembered. Cubic’s use of a cubic function for growth after congestion feels almost biological—slow near the last known bottleneck, then accelerating.</p>
+            <p>Small reminder to myself: real understanding comes from reading the actual algorithms, not just high-level summaries.</p>
+        </article>
+
+        <article>
+            <time datetime="2025-12-12">12 December 2025</time>
+            <h2>Inside an old ATX power supply</h2>
+            <p>Opened a 450 W PSU from around 2008. The size and quality of the capacitors surprised me—large, name-brand, clearly over-specced for the rated output. Modern budget units feel flimsy by comparison. The fan controller was a simple thermistor circuit; nothing programmable. It worked for fifteen years without failure.</p>
+            <p>Makes me wonder how much longevity we traded for thinner laptops and lower prices.</p>
+        </article>
+
+        <article>
+            <time datetime="2025-11-03">3 November 2025</time>
+            <h2>Virtual memory is not just swapping</h2>
+            <p>I used to conflate virtual memory entirely with “swapping pages to disk.” Reading deeper, the primary purpose is address space isolation and flexible allocation. Paging to disk is just one possible policy when physical memory runs low. On many embedded systems there is virtual memory without any swap at all.</p>
+            <p>A useful distinction to keep in mind.</p>
+        </article>
+    </main>
+
+    <footer>
+        <small>Static HTML + CSS • No cookies • No tracking • No JavaScript</small>
+    </footer>
+</body>
+</html>
